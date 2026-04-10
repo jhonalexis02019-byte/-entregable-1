@@ -1,0 +1,286 @@
+/* JHON ALEXIS RONCANCIO RUIZ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.carousel-inner {
+    background-color: #000;
+}
+
+.carousel-item img {
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    padding: 10px;
+}
+
+/* --- 2. HEADER --- */
+.contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.LogoUni {
+    height: 80px;
+}
+
+
+.mi-navegacion {
+    background-color: #0B750E;
+    width: 100%;              
+    margin: 0;               
+    padding: 10px 0;          
+    position: sticky;
+    top: 0;
+    z-index: 2000;
+}
+
+
+.menu-enlaces {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;          
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+
+.menu-enlaces li a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    display: block;
+}
+
+.menu-enlaces {
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+
+.menu-enlaces a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+
+.redSocial {
+    position: fixed;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    z-index: 1000;
+}
+
+.redSocial .icon {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+}
+
+.facebook { 
+    background-color: #3b5998; 
+    border-radius: 0 8px 0 0; 
+}
+.twitter  { 
+    background-color: #000; 
+}
+
+
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.grid {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr;
+}
+
+/* --- EQUIPOSSSSSSSSSSs --- */
+#equipos {
+    padding: 40px 0;
+    text-align: center;
+}
+
+.equipos-grid {
+    display: grid;
+    gap: 25px;
+}
+
+.equipo-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.integrantes {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.persona {
+    width: 100px;
+    text-align: center;
+}
+
+.persona img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* --- RESULTADOS --- */
+#resultados {
+    padding: 40px 0;
+    text-align: center;
+}
+
+.resultados-grid {
+    display: grid;
+    gap: 25px;
+}
+
+.resultado-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+/* --- PRODUCTOS --- */
+#productos {
+    padding: 40px 0;
+    text-align: center;
+}
+
+.productos-grid {
+    display: grid;
+    gap: 25px;
+}
+
+.producto-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.btn-descarga {
+    display: inline-block;
+    padding: 8px 15px;
+    background: #0B750E;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+/* --- GALERIAAAAAAAAAAAAAAAAAAA --- */
+.galeria-grid {
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.galeria-grid img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+/* --- CONTACTOOOOOOOOOOOOOO --- */
+#contacto {
+    text-align: center;
+}
+
+.form-contacto input,
+.form-contacto textarea {
+    width: 80%;
+    margin: 5px;
+    padding: 5px;
+}
+
+.form-contacto button {
+    padding: 5px 10px;
+    background: green;
+    color: white;
+    border: none;
+}
+
+
+footer {
+    background: #0B750E;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/*  CELULARESSSSSSSS */
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 250px;
+    }
+}
+
+/* TABLETTTTTTTT */
+@media (min-width: 600px) {
+    .grid,
+    .equipos-grid,
+    .resultados-grid,
+    .productos-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .galeria-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/*  PCCCCCCCCCCCCCCCCCCCC */
+@media (min-width: 900px) {
+    .grid,
+    .equipos-grid,
+    .resultados-grid,
+    .productos-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .galeria-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* CELULARES PEQUEÑOSSSSSSSSSS  */
+@media (max-width: 480px) {
+    .menu-enlaces {
+        gap: 10px;
+        font-size: 0.8rem;
+    }
+}
